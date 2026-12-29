@@ -179,6 +179,7 @@
     function applyLayout(root) {
         root.style.setProperty("display", "inline-flex", "important");
         root.style.setProperty("flex-direction", "row", "important");
+        root.style.setProperty("max-width", "240px", "important");
     }
 
     // Generate a predictable ID from the import URL.
