@@ -171,7 +171,7 @@
 
     // Force the basic layout, regardless of author's inline CSS.
     function applyLayout(root) {
-        root.style.setProperty("display", "flex", "important");
+        root.style.setProperty("display", "inline-flex", "important");
         root.style.setProperty("flex-direction", "row", "important");
     }
 
