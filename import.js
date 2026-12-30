@@ -177,9 +177,13 @@
 
     // Force the basic layout, regardless of author's inline CSS.
     function applyLayout(root) {
-        root.style.setProperty("display", "inline-flex", "important");
-        root.style.setProperty("flex-direction", "row", "important");
-        root.style.setProperty("max-width", "240px", "important");
+        root.style.setProperty("display",        "inline-flex", "important");
+        root.style.setProperty("flex-direction", "row",         "important");
+        root.style.setProperty("flex-wrap",      "nowrap",      "important");
+        root.style.setProperty("align-items",    "center",      "important");
+        root.style.setProperty("box-sizing",     "border-box",  "important");
+        root.style.setProperty("vertical-align", "middle",      "important");
+        root.style.setProperty("max-width",      "240px",       "important");
     }
 
     // Generate a predictable ID from the import URL.
